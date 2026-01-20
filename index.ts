@@ -1,0 +1,8 @@
+export { smartCache } from './rollup/plugin.js'
+export type { SmartCacheOptions } from './rollup/plugin.js'
+export { computeHash } from './hash/computeHash.js'
+export type { ComputeHashOptions } from './hash/computeHash.js'
+export { FileStore } from './cache/fileStore.js'
+export type { FileStoreOptions } from './cache/fileStore.js'
+export type { CacheEntry } from './cache/cacheStore.js'
+export type { CacheMetadata } from './cache/metadata.js'

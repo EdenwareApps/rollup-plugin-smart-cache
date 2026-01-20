@@ -1,0 +1,55 @@
+{
+  "name": "rollup-plugin-smart-cache",
+  "version": "1.0.0",
+  "description": "Rollup plugin with persistent hash-based cache that skips bundling when inputs haven't changed",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./presets": {
+      "import": "./dist/integration/index.js",
+      "require": "./dist/integration/index.js",
+      "types": "./dist/integration/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc --noEmit && echo '✅ All TypeScript checks passed'",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "rollup",
+    "rollup-plugin",
+    "cache",
+    "build-cache",
+    "incremental-build"
+  ],
+  "author": "EdenwareApps <contact@edenware.app>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "rollup": "^3.0.0 || ^4.0.0"
+  },
+  "dependencies": {
+    "fast-glob": "^3.3.2",
+    "proper-lockfile": "^4.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/proper-lockfile": "^4.0.3",
+    "rollup": "^4.9.0",
+    "typescript": "^5.3.3"
+  }
+}
